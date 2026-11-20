@@ -1,4 +1,9 @@
-
+ // CREATIVE FEATURE: Live Scripture Memorization Progress Tracker
+ /*
+  Track's the user's memorization progress after each round. 
+ And the progress bar updates dynamically based on the number of words
+ successfully hidden. 
+ */
 
 using System;
 
