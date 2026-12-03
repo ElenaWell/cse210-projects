@@ -1,0 +1,10 @@
+Score|60
+Stats|4|2
+SimpleGoal|daily walk|I'll walk every single day to develop an healthy habit. |10|True
+EternalGoal|Go to temple atleast once a month|To perform temple ordinance and keep my covenants|20
+ChecklistGoal|Solve chess puzzles|Solve atleast 50 tactical puzzles and 1-3 positional puzzles daily. |10|6|1|20
+Badge|First Steps|Record your first goal event.|True
+Badge|Goal Getter|Earn 500 points.|False
+Badge|Dedicated Soul|Earn 1,000 points.|False
+Badge|Eternal Champion|Record 10 eternal goal events.|False
+Badge|Quest Master|Complete 5 goals.|False
