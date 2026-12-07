@@ -1,4 +1,9 @@
+// Creative Enhancement:
+// Established Toji Fitness Center as a branded exercise tracking system
+// with a custom slogan and organized activity report presentation.
+
 using System;
+
 using System.Collections.Generic;
 
 class Program
